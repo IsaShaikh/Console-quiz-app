@@ -80,6 +80,10 @@ Open Main.java → Right-click → Run Main.main().
 Below is an example of Console Quiz App (With All features Covered):
 
 
+https://github.com/user-attachments/assets/e434a400-5eb0-4de0-afa5-d7631ae49ab7
+
+
+
 ---
 ## 🔮 Future Enhancements
 
